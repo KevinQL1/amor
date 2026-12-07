@@ -27,10 +27,10 @@ jobs:
           cache: npm
       - name: Instalar dependencias
         run: npm ci
-        - name: Construir aplicación
-          run: npm run build
-        - name: Configurar Pages
-          uses: actions/configure-pages@v5
+      - name: Construir aplicación
+        run: npm run build
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
         with:
